@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OOP", "OOP\OOP.csproj", "{EB9236A5-C891-4A31-AB65-71AB93D5795F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "exepciones", "exepciones\exepciones.csproj", "{57191788-653C-45DC-9EE8-196E18D849B9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LINQ", "LINQ\LINQ.csproj", "{1DEA0B1D-1A29-47DE-9C00-2436AE623DAA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EB9236A5-C891-4A31-AB65-71AB93D5795F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EB9236A5-C891-4A31-AB65-71AB93D5795F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EB9236A5-C891-4A31-AB65-71AB93D5795F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EB9236A5-C891-4A31-AB65-71AB93D5795F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{57191788-653C-45DC-9EE8-196E18D849B9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{57191788-653C-45DC-9EE8-196E18D849B9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{57191788-653C-45DC-9EE8-196E18D849B9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{57191788-653C-45DC-9EE8-196E18D849B9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1DEA0B1D-1A29-47DE-9C00-2436AE623DAA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1DEA0B1D-1A29-47DE-9C00-2436AE623DAA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1DEA0B1D-1A29-47DE-9C00-2436AE623DAA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1DEA0B1D-1A29-47DE-9C00-2436AE623DAA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7E26444A-558C-4F33-9DAF-E1749BBB0EEE}
+	EndGlobalSection
+EndGlobal
